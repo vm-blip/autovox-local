@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://vm-blip.github.io/autovox-local/sitemap.xml
