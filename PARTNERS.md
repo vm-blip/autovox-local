@@ -24,7 +24,7 @@ endorsement.
 newsletter, or an introduction to the person who runs partner/events.
 We do not claim any association endorses us. No revenue share or referral fee.
 
-**Contact:** Varun Menon · vm@vernallc.com · +1 (604) 767-1122
+**Contact:** Varun Menon · vm@enterns.com · +1 (604) 767-1122
 Verna Management LLC, 6000 Summit Pl, Alpharetta, GA 30009, USA
 Live pages: https://vm-blip.github.io/autovox-local/
 Public research note: https://github.com/vm-blip/autovox-local/blob/main/LAUNCH.md

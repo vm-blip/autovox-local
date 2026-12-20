@@ -56,7 +56,7 @@ note.
 Feedback from owners and from people who advise local businesses. If you run a
 clinic, a studio, a shop or a trades business in Metro Vancouver, or you advise
 one: what would make you trust an AI assistant with your line, and what would
-make you hang up? Write to **vm@vernallc.com**.
+make you hang up? Write to **vm@enterns.com**.
 
 *AutoVox and ShopDesk are products of Verna Management LLC, 6000 Summit Pl,
 Alpharetta, GA 30009, USA · +1 (604) 767-1122.*
