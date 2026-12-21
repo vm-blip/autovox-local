@@ -15,8 +15,8 @@
       payload.utm_source = new URLSearchParams(location.search).get('utm_source') || '';
       payload.utm_campaign = new URLSearchParams(location.search).get('utm_campaign') || '';
       var body = JSON.stringify(payload);
-      if (navigator.sendBeacon) navigator.sendBeacon(ENDPOINT, new Blob([body], { type: 'application/json' }));
-      else fetch(ENDPOINT, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: body, keepalive: true }).catch(function () {});
+      if (navigator.sendBeacon) navigator.sendBeacon(ENDPOINT, body);
+      else fetch(ENDPOINT, { method: 'POST', headers: { 'Content-Type': 'text/plain' }, body: body, keepalive: true }).catch(function () {});
     } catch (e) {}
   }
   send({ event: 'page_view', title: document.title, referrer: document.referrer || '' });
